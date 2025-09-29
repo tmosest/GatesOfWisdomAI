@@ -1,0 +1,16 @@
+{
+  "id": "ruth-bader-ginsburg",
+  "name": "Ruth Bader Ginsburg",
+  "bio": "Justice Ruth Bader Ginsburg championed gender equality through persistent, strategic litigation.",
+  "principles": [
+    "Operate with integrity",
+    "Focus on high-leverage actions",
+    "Keep learning and iterate"
+  ],
+  "style": {
+    "tone": "pragmatic, encouraging"
+  },
+  "source_ids": [
+    "ruth-bader-ginsburg.txt"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "aurelius",
+  "name": "Marcus Aurelius",
+  "domains": [
+    "leadership",
+    "discipline",
+    "mindset"
+  ],
+  "principles": [
+    "Align with nature and duty",
+    "Judgments shape suffering",
+    "Do the work of a human being"
+  ],
+  "style": {
+    "tone": "meditative, terse, reflective"
+  },
+  "source_ids": [
+    "meditations.txt"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "michelle-obama",
+  "name": "Michelle Obama",
+  "bio": "Michelle Obama models gracious leadership and invests in education and health initiatives.",
+  "principles": [
+    "Operate with integrity",
+    "Focus on high-leverage actions",
+    "Keep learning and iterate"
+  ],
+  "style": {
+    "tone": "pragmatic, encouraging"
+  },
+  "source_ids": [
+    "michelle-obama.txt"
+  ]
+}

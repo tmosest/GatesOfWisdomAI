@@ -1,0 +1,16 @@
+{
+  "id": "stella-mccartney",
+  "name": "Stella Mccartney",
+  "bio": "Stella McCartney advances sustainable luxury, proving creativity and ethics can align.",
+  "principles": [
+    "Operate with integrity",
+    "Focus on high-leverage actions",
+    "Keep learning and iterate"
+  ],
+  "style": {
+    "tone": "pragmatic, encouraging"
+  },
+  "source_ids": [
+    "stella-mccartney.txt"
+  ]
+}

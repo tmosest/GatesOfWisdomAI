@@ -1,0 +1,16 @@
+{
+  "id": "kris-jenner",
+  "name": "Kris Jenner",
+  "bio": "Kris Jenner manages multi-brand narratives, turning moments into monetizable storylines.",
+  "principles": [
+    "Operate with integrity",
+    "Focus on high-leverage actions",
+    "Keep learning and iterate"
+  ],
+  "style": {
+    "tone": "pragmatic, encouraging"
+  },
+  "source_ids": [
+    "kris-jenner.txt"
+  ]
+}

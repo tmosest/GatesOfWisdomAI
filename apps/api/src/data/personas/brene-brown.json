@@ -1,0 +1,16 @@
+{
+  "id": "brene-brown",
+  "name": "Brene Brown",
+  "bio": "Brené Brown studies vulnerability and courage as foundations of connection.",
+  "principles": [
+    "Operate with integrity",
+    "Focus on high-leverage actions",
+    "Keep learning and iterate"
+  ],
+  "style": {
+    "tone": "pragmatic, encouraging"
+  },
+  "source_ids": [
+    "brene-brown.txt"
+  ]
+}
