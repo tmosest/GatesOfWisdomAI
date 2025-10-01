@@ -172,3 +172,4 @@ docker compose up -d
 
 ### TODO
 - FIX UI... curl works still lol...
+- Add more setup steps for the ollama models etc.

@@ -28,10 +28,10 @@ services:
       build:
         context: ./apps/web
         args:
-          NEXT_PUBLIC_API_URL: http://api:5057   # this is the service hostname inside the compose network
+          NEXT_PUBLIC_API_URL: http://localhost:5057   # this is the service hostname inside the compose network
       container_name: cog-web
       environment:
-        NEXT_PUBLIC_API_URL: http://api:5057     # optional; good to keep for clarity
+        NEXT_PUBLIC_API_URL: http://localhost:5057     # optional; good to keep for clarity
         PORT: 3000
       ports:
         - "3001:3000"
